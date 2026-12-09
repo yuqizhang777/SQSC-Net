@@ -40,7 +40,7 @@ Third-party products retain their original access and reuse conditions. Obtain o
 
 ## Required for a complete training dataset
 
-County-year labels alone are not model inputs. Full training also requires the original 12-period remote-sensing and meteorological arrays, masks, calendar features, fragment-to-county membership, fold definitions, historical-label admission rules, source-only scaling statistics, and auxiliary wheat-type predictions. These additional inputs are not included in this data-and-model-artifact release. The metric-reproduction scripts operate directly on the frozen prediction tables.
+County-year labels alone are not model inputs. Full training also requires the original 12-period remote-sensing and meteorological arrays, masks, calendar features, fragment-to-county membership, fold definitions, historical-label admission rules, source-only scaling statistics, and auxiliary wheat-type predictions. The additional inputs for the 60-day SQSC-Net workflow are supplied in the versioned training archive described in [TRAINING.md](TRAINING.md). They include the original processed observations, masks, county membership, fold definitions, historical admission records, scalers and fixed auxiliary models. The lightweight metric-reproduction script still operates directly on the frozen prediction tables and does not require that archive.
 
 ## Separate 2024 statistics
 

@@ -1,0 +1,8 @@
+# Install PyTorch 2.8.0 with the CUDA build appropriate to your machine.
+# The reported fits used PyTorch 2.8.0+cu128. CPU runs are supported for checks.
+torch==2.8.0
+numpy>=2.2,<2.5
+pandas>=2.2,<2.4
+pyarrow>=19,<23
+catboost==1.2.8
+PyYAML>=6,<7

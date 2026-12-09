@@ -9,3 +9,7 @@ The configuration files preserve metadata from the historical run. In particular
 The checkpoint manifest records the year, fold, saved epoch, original-file SHA-256, and model-state export SHA-256. State files contain model tensors without optimizer states. Scaling metadata are included, but input arrays, calendar masks, county membership, and the fixed auxiliary wheat-type fractions are also required to perform inference on complete county batches.
 
 CPU restoration was previously verified with PyTorch 2.10.0+cu126. Historical training used PyTorch 2.8.0+cu128. The metric-reproduction command does not require PyTorch.
+
+## Cold initialization for retraining
+
+The architecture constructor above is intended for checkpoint restoration. Training uses `reproduction/train.py::initial_model`, which restores the exact zero-step Transformer tensors, installs the shared-query/value-bypass encoder and identity-initialized conditional heads, and restores the archived random-number state. It checks the final cold tensor digest before any optimization. See [TRAINING.md](TRAINING.md) for the processed input archive and historical-only selection workflow.

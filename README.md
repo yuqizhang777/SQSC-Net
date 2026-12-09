@@ -58,9 +58,21 @@ python scripts/check_weights.py
 
 The check runs on CPU and strictly restores each model state. The saved configurations retain historical base-model names; the constructor applies the shared-query encoder, identity value projection, and seasonal environmental conditioning used in SQSC-Net. Read [MODEL.md](docs/MODEL.md) before using those configurations.
 
+## Retrain the 60-day SQSC-Net model
+
+The original period-level inputs, historical-label admission records, source-fitted scalers and auxiliary wheat-type models are supplied as a versioned [training-data release](https://github.com/yuqizhang777/SQSC-Net/releases/tag/training-60d-v1). Follow [TRAINING.md](docs/TRAINING.md) to prepare the exact folds, repeat historical-only epoch selection, refit the model, resume interrupted runs and generate county forecasts. The workflow covers 2022–2024, five folds per year, at the 60-day lead time.
+
+```bash
+python reproduction/download_assets.py --directory training_data
+python reproduction/prepare_inputs.py --assets training_data --year 2024 --fold 0 --stage outer --output work/2024_fold0_outer
+python reproduction/train.py --assets training_data --prepared work/2024_fold0_outer --output work/2024_fold0_refit --device cuda
+```
+
+Read the scope and validation notes before training. A successful replay of saved predictions is different from repeating a complete optimization run.
+
 ## Scope and sources
 
-This release provides compiled labels, frozen predictions, metric-reproduction scripts, and trained-model artifacts. Complete portable preprocessing and retraining are outside this release; they also require the original input arrays and fold-specific auxiliary wheat-type models. The included weights are useful for model inspection and restoration, but are not a complete standalone inference pipeline for new locations.
+This release provides compiled labels, frozen predictions, metric-reproduction scripts, trained-model artifacts, and the 60-day SQSC-Net retraining workflow. The separate training archive supplies the original period-level input arrays and fixed auxiliary wheat-type models. The preparation code retains the original fold selection, normalization and numerical checks. Rebuilding period-level observations from raw satellite scenes or preparing entirely new locations remains a separate upstream data task. The 30-/90-day and supplementary comparison results are provided as result tables; the new retraining entrypoint is scoped to the main 60-day SQSC-Net fits.
 
 The 8,053 county-years cover 2003–2023 and are the union of main-experiment samples, not the training set of every fold. Nine historical records retain area supervision with no available yield. The separate 2024 label table contains the 392 evaluated counties and has its own source table. The 2024 grid-fragment table covers 437 forecast counties; only 392 have eligible labels for the principal county evaluation.
 

@@ -8,3 +8,7 @@ raw/
 cache/
 logs/
 dist/
+
+training_data/
+work/
+*.partial

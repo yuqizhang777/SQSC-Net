@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "scope": "60-day SQSC-Net input preparation, selection/refit software, and pretrained inference replay",
+  "asset_archive_sha256": "366ff682101f9368a92bcf964d3f46dc085b0873f55d03a3c581805ae1dd99f5",
+  "asset_files_verified": 2896,
+  "initial_tensor_digest": "e900be12f592fae0fccbd1bac646bd88c4fb445f64bcaee745c7ba69dfa3212c",
+  "inner_input_checks": [
+    {
+      "year": 2022,
+      "fold": 0,
+      "contexts": 2,
+      "passed": true
+    },
+    {
+      "year": 2024,
+      "fold": 0,
+      "contexts": 3,
+      "passed": true
+    }
+  ],
+  "pretrained_replays": [
+    {
+      "year": 2022,
+      "fold": 0,
+      "forecast_counties": 80,
+      "matched_evaluation_counties": 80,
+      "max_abs_yield_difference": 0.00537109375,
+      "rtol": 2e-06,
+      "atol_kg_ha": 0.03,
+      "optimizer_updates": 0,
+      "passed": true
+    },
+    {
+      "year": 2024,
+      "fold": 0,
+      "forecast_counties": 99,
+      "matched_evaluation_counties": 79,
+      "max_abs_yield_difference": 0.00390625,
+      "rtol": 2e-06,
+      "atol_kg_ha": 0.03,
+      "optimizer_updates": 0,
+      "passed": true
+    }
+  ],
+  "resume_software_check": {
+    "passed": true,
+    "device": "cpu",
+    "optimizer_updates_executed": 3,
+    "reported_model_weights_modified": false,
+    "discarded_software_check": true,
+    "resume_loss_exact": true,
+    "resume_parameters_exact": true,
+    "first_batch_counties": 1,
+    "first_update_loss": 0.6005631685256958
+  },
+  "frozen_metric_recomputation": {
+    "county_years": 1247,
+    "prediction_rows": 7482,
+    "metric_rows": 24,
+    "passed": true
+  },
+  "full_optimization_rerun_performed": false,
+  "all_fifteen_folds_retrained_for_this_release": false,
+  "reported_predictions_or_experimental_results_changed": false
+}
