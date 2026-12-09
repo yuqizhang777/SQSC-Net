@@ -1,0 +1,62 @@
+{
+  "model": {
+    "area_parameterization": "sigmoid_total_times_frozen_type_fractions",
+    "attention_type": "full",
+    "d_ff": 128,
+    "d_model": 64,
+    "dropout": 0.1,
+    "e_layers": 2,
+    "gat_heads": 4,
+    "gat_layers": 2,
+    "gat_mode": "none",
+    "informer_factor": 3,
+    "initial_wheat_fraction": 0.1,
+    "n_heads": 4,
+    "sequence_backbone": "informer",
+    "shared_backbone": true,
+    "source_encoder_mode": "dual",
+    "unknown_yield_head": "explicit_model_estimate_not_a_type_label",
+    "use_importance_gate": true,
+    "use_reliability_gate": false,
+    "yield_scale_kg_ha": 1000.0
+  },
+  "comparison": {
+    "name": "transformer_full",
+    "kind": "matched_encoder_with_same_weak_supervision_and_heads",
+    "paper_architecture_exact_replication": false,
+    "forecast_inputs_and_labels_unchanged": true,
+    "model_capacity_exactly_matched": false
+  },
+  "loss": {
+    "duplicate_derived_production_objective": false,
+    "lambda_area": 0.5,
+    "lambda_yield": 0.5,
+    "scales_from_validation_or_test": "forbidden",
+    "target_based_area_recalibration": "forbidden",
+    "type": "training_mean_normalized_rmse"
+  },
+  "training": {
+    "amp": true,
+    "batch_unit": "complete_county_year",
+    "checkpoint_every": 1,
+    "counties_per_batch": 32,
+    "early_stopping_patience": 15,
+    "gradient_clip_norm": 1.0,
+    "learning_rate": 0.0003,
+    "max_epochs": 12,
+    "optimizer": "adamw",
+    "seed": 42,
+    "weight_decay": 0.0001
+  },
+  "data": {
+    "forecast_lead_days": 60,
+    "forecast_stage": "calendar_lead60",
+    "future_slots_masked": true,
+    "generalization_design": "blocked_forward",
+    "phenology_confidence_used": false,
+    "total_calendar_steps": 12,
+    "outer_fold": 3,
+    "outer_year": 2022,
+    "selection_level": "outer"
+  }
+}

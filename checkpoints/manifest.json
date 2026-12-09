@@ -1,0 +1,122 @@
+[
+  {
+    "year": 2022,
+    "fold": 0,
+    "epoch": 76,
+    "checkpoint": "checkpoints/sqsc_2022_fold0.pt",
+    "source_sha256": "1a44271cdce1433842c10fbb2d76acc9023d3a285000b6b0ecfb3ba351186b5b",
+    "export_sha256": "64b0e53ba8b7dae7ef0f0666069691309d42ffd8ab330d9e904a3fa18d260951"
+  },
+  {
+    "year": 2022,
+    "fold": 1,
+    "epoch": 63,
+    "checkpoint": "checkpoints/sqsc_2022_fold1.pt",
+    "source_sha256": "df6f59ed8b93be6ac639fe6f4272035a043d3416f0a58dba1b0af9ab3be91400",
+    "export_sha256": "103b2ca2af7d1885a2f74980b00e8b51cec44af2abc6062d3c30627a7646bc45"
+  },
+  {
+    "year": 2022,
+    "fold": 2,
+    "epoch": 4,
+    "checkpoint": "checkpoints/sqsc_2022_fold2.pt",
+    "source_sha256": "5fe1e67360ce764a628552c556807345e9d9720e3e099a7daed574e83581a50d",
+    "export_sha256": "a132ad9d41c15da768f8eaa3974401bf37afa7fab219e38f30ea62bacd50258e"
+  },
+  {
+    "year": 2022,
+    "fold": 3,
+    "epoch": 12,
+    "checkpoint": "checkpoints/sqsc_2022_fold3.pt",
+    "source_sha256": "b40b5957ff96cad5745acd10a97f2cb7d6dcd3cbbbb2d4c00c853aa4f89a934c",
+    "export_sha256": "c0ab5c517f9fa4edfbb98c26040d159df6b980af888dadd363a41b0bf2803a1b"
+  },
+  {
+    "year": 2022,
+    "fold": 4,
+    "epoch": 84,
+    "checkpoint": "checkpoints/sqsc_2022_fold4.pt",
+    "source_sha256": "b3e6994b090c5b83af4b62cb727653a763f2bab21a751f469cc2992bc236caac",
+    "export_sha256": "0a8fab50fe2843ddf80fa05bc343e7d49fffcfc282846c844cd990ce8bae5ef1"
+  },
+  {
+    "year": 2023,
+    "fold": 0,
+    "epoch": 77,
+    "checkpoint": "checkpoints/sqsc_2023_fold0.pt",
+    "source_sha256": "b91abcbffb880f110fda7c8c1a4afd0aa7cfe901e2326a7dff2e540060fa6eb7",
+    "export_sha256": "5c9358adda60f70b167f0e8f4d83f9057ee4dbe15e958c01ee6f9bab1cfa63c0"
+  },
+  {
+    "year": 2023,
+    "fold": 1,
+    "epoch": 90,
+    "checkpoint": "checkpoints/sqsc_2023_fold1.pt",
+    "source_sha256": "89eef5d880c7048dd3b5bc0b2873aed47a49eb59bd0a25320d7de3e874a04ba3",
+    "export_sha256": "88402781533955bfe74fbbe9f6442234a56ca6f6698e83945d6dab1fb027ac7b"
+  },
+  {
+    "year": 2023,
+    "fold": 2,
+    "epoch": 4,
+    "checkpoint": "checkpoints/sqsc_2023_fold2.pt",
+    "source_sha256": "7015d8b5d6a361491ebb4f8d244a505e5cece711c5f02c1e9eaf6ce0e7b4e7fb",
+    "export_sha256": "265402de133d2f975f6d901fad3db9cc596a153b5411c3d87e637c38dc1ba1ab"
+  },
+  {
+    "year": 2023,
+    "fold": 3,
+    "epoch": 93,
+    "checkpoint": "checkpoints/sqsc_2023_fold3.pt",
+    "source_sha256": "4794f995b2a832926751259706fdc754ebb9a4dc5a4b1143e9b655c54ea4dd50",
+    "export_sha256": "48c35215ba20ca2e86ef362163e006e0499c8577a71300398ea9b56afada628c"
+  },
+  {
+    "year": 2023,
+    "fold": 4,
+    "epoch": 13,
+    "checkpoint": "checkpoints/sqsc_2023_fold4.pt",
+    "source_sha256": "97c93c5c267d1598cfccf2e7057eebbdd831d962d2129563d38268c14f721920",
+    "export_sha256": "4f8704d4c39b289db50e0458ea7e13f49e6eb26ed0a67792445e2a814f65028b"
+  },
+  {
+    "year": 2024,
+    "fold": 0,
+    "epoch": 33,
+    "checkpoint": "checkpoints/sqsc_2024_fold0.pt",
+    "source_sha256": "7c4388c6764c8cc84adae6abcb82b3c275d1d7d700af5f979a8409a20b444b6b",
+    "export_sha256": "bb716300ce056eee0505b38df1d6591975d5016f74810b832fb974523b8f5f8e"
+  },
+  {
+    "year": 2024,
+    "fold": 1,
+    "epoch": 28,
+    "checkpoint": "checkpoints/sqsc_2024_fold1.pt",
+    "source_sha256": "43c4876d2dba27c2e888f2921a6e05711b295092c5a23c129c7a3f8b1bfe361a",
+    "export_sha256": "de9009b4980ca6764ccce0ccbd20e3849115926552883fbd914cb08276caafd4"
+  },
+  {
+    "year": 2024,
+    "fold": 2,
+    "epoch": 4,
+    "checkpoint": "checkpoints/sqsc_2024_fold2.pt",
+    "source_sha256": "70182ae6c746a475a2be066bd71c161714e8e6b705d9cdc94578d0098930edb6",
+    "export_sha256": "9c8572b2ac9765cf553b07845fce4fd74eb2c9731d7ca05a49c3eb3defb10b0a"
+  },
+  {
+    "year": 2024,
+    "fold": 3,
+    "epoch": 49,
+    "checkpoint": "checkpoints/sqsc_2024_fold3.pt",
+    "source_sha256": "ad0994172bfa3fa718f1be4e415aefb329044600ad7f0c16966b5662fddadddd",
+    "export_sha256": "ef68c6c693469afc90e19c932719cd3231fd94db6e461ea8bfd889e7248dadb2"
+  },
+  {
+    "year": 2024,
+    "fold": 4,
+    "epoch": 20,
+    "checkpoint": "checkpoints/sqsc_2024_fold4.pt",
+    "source_sha256": "880bac37941ffa7cf1108ea7ed4b1235e84254b0a8bdfceb9059fcabf9816693",
+    "export_sha256": "caee61d4fd6e9f9eee04621e21c3ec9957c985f3b4fd2b80e6ddbe75208a31d3"
+  }
+]

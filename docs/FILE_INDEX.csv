@@ -1,0 +1,98 @@
+﻿file,bytes,data_rows,columns
+.gitignore,71,,
+checkpoints/sqsc_2022_fold0.pt,748287,,
+checkpoints/sqsc_2022_fold1.pt,748287,,
+checkpoints/sqsc_2022_fold2.pt,748287,,
+checkpoints/sqsc_2022_fold3.pt,748287,,
+checkpoints/sqsc_2022_fold4.pt,748287,,
+checkpoints/sqsc_2023_fold0.pt,748287,,
+checkpoints/sqsc_2023_fold1.pt,748287,,
+checkpoints/sqsc_2023_fold2.pt,748287,,
+checkpoints/sqsc_2023_fold3.pt,748287,,
+checkpoints/sqsc_2023_fold4.pt,748287,,
+checkpoints/sqsc_2024_fold0.pt,748287,,
+checkpoints/sqsc_2024_fold1.pt,748287,,
+checkpoints/sqsc_2024_fold2.pt,748287,,
+checkpoints/sqsc_2024_fold3.pt,748287,,
+checkpoints/sqsc_2024_fold4.pt,748287,,
+configs/sqsc_2022_fold0.json,1849,,
+configs/sqsc_2022_fold1.json,1849,,
+configs/sqsc_2022_fold2.json,1848,,
+configs/sqsc_2022_fold3.json,1849,,
+configs/sqsc_2022_fold4.json,1849,,
+configs/sqsc_2023_fold0.json,1849,,
+configs/sqsc_2023_fold1.json,1849,,
+configs/sqsc_2023_fold2.json,1848,,
+configs/sqsc_2023_fold3.json,1849,,
+configs/sqsc_2023_fold4.json,1849,,
+configs/sqsc_2024_fold0.json,1914,,
+configs/sqsc_2024_fold1.json,1914,,
+configs/sqsc_2024_fold2.json,1913,,
+configs/sqsc_2024_fold3.json,1914,,
+configs/sqsc_2024_fold4.json,1914,,
+data/annual_grid_yield_2022_2024.csv,3079027,21955,yield_year; grid_id; pred_area_ha; pred_production_t; intersection_area_ha; yield_kg_ha; longitude; latitude
+data/common_grid_mean_2022_2023.csv,842406,6770,grid_id; yield_2022; yield_2023; mean_kg_ha; support_difference_m2; longitude; latitude
+data/county_labels_2024_evaluation.csv,36793,392,county_code; yield_year; target_yield_kg_ha; target_production_t; county_area_ha_implied; label_origin
+data/county_labels_main_experiment.csv,606644,8053,county_code; yield_year; target_yield_kg_ha; target_production_t; county_area_ha_implied; label_origin
+data/county_predictions_60d.csv,681798,7482,county_code; yield_year; model; seed; case; yield_total_kg_ha; pred_yield_kg_ha
+data/county_statistics_provenance.csv,3755343,8244,county_code; yield_year; source_row_index; province; city; county_name; edition_year; wheat_type_normalized; label_type; source_title; source_url; source_original_url; table_title; page_or_sheet; verification_status; verification_method; area_unit_raw; production_unit_raw; yield_unit_raw; yield_value_origin; match_status; match_method; canonical_selected; duplicate_status; yield_training_eligible; production_loss_eligible
+data/county_statistics_provenance_2024.csv,162642,392,county_code; yield_year; label_type; source_row_index; province; city; county_name; original_wheat_type; area_value_raw; area_unit_raw; production_value_raw; production_unit_raw; yield_value_raw; yield_unit_raw; area_ha; production_t; published_yield_kg_ha; derived_yield_kg_ha; selected_yield_kg_ha; published_vs_derived_relative_error; production_loss_eligible; match_method; type_overlap_status; source_title; source_url; source_sha256; page_or_sheet; verification_status; qa_flag
+data/evaluation_yields.csv,32339,1247,county_code; yield_year; yield_total_kg_ha
+data/experiment_county_years.csv,497224,8053,county_code; yield_year; county_name; province; in_source_training; in_evaluation; in_B_history; in_inner_history; in_recovered
+data/grid_fragments_2022_2023_60d.csv,3316514,23032,yield_year; grid_id; county_code; intersection_area_ha; case; pred_area_ha; pred_production_t; pred_yield_kg_ha
+data/grid_fragments_2024_60d.csv,3547552,11334,county_code; yield_year; grid_id; province_code; intersection_area_ha; county_available_date; case; winter_area_ha; winter_yield_kg_ha; winter_production_t; spring_area_ha; spring_yield_kg_ha; spring_production_t; pred_area_ha; pred_production_t; pred_yield_kg_ha; type_winter_fraction; type_spring_fraction
+data/quality_variable_dictionary.csv,3091,24,顺序; 字段; 角色; 单位或变换
+data/scientific_variable_dictionary.csv,2604,24,分组; 组内顺序; 字段; 含义; 单位; 来源; 处理口径
+data/supplementary_history_sources.csv,1954,65,county_code; yield_year; source_url; publication_evidence_url; production_evidence_url; source_page_or_sheet; publication_date_upper_bound
+data/winter27_validation.csv,33579,27,county_code; yield_year; label_type; source_row_index; province; city; county_name; original_wheat_type; area_value_raw; area_unit_raw; production_value_raw; production_unit_raw; yield_value_raw; yield_unit_raw; area_ha; production_t; published_yield_kg_ha; derived_yield_kg_ha; selected_yield_kg_ha; published_vs_derived_relative_error; production_loss_eligible; match_method; type_overlap_status; source_title; source_url; source_file; source_sha256; page_or_sheet; verification_status; qa_flag; table_title; source_notes; unit_and_raw_row_check; canonical_season_yield_match; boundary_gate_pass; accepted_prior_source_ledger; current_official_source_rechecked; source_review_status; truth_area_ha; truth_production_t; truth_yield_kg_ha; accounting_yield_kg_ha; source_rounding_relative_error; area_semantics; case; pred_area_ha; pred_production_t; pred_yield_kg_ha; grid_fragments; positive_season_area_nodes; predicted_season_area_share; prediction_status; county_available_date; season_ndvi_visible_nodes; predicted_area_share_with_visible_season_ndvi; in_original_392_total_evaluation; yield_kg_ha_error; yield_kg_ha_relative_error_percent; area_ha_error; area_ha_relative_error_percent; production_t_error; production_t_relative_error_percent
+data/yearbook_source_index.csv,266260,1055,source_title; source_url; source_original_url; table_title; page_or_sheet; edition_year
+docs/DATA.md,6246,,
+docs/MODEL.md,1602,,
+docs/RELEASE_STATUS.md,823,,
+docs/REUSE.md,802,,
+README.md,5500,,
+requirements-model.txt,226,,
+results/ablation_results.csv,2069,16,period; configuration; model_id; query_encoder; seasonal_gain; n; lead_days; seed; SSE; SST; r2; delta_r2
+results/leadtime_results.csv,795,12,period; lead_days; model; n; seed; r2; table4_r2
+results/model_metric_intervals.csv,6814,72,period; model; metric; n; counties; point; ci95_low; ci95_high; resamples
+results/reproduced_metrics.csv,2938,24,model; period; n; r2; rmse_kg_ha; mae_kg_ha; bias_kg_ha; nrmse_pct
+results/winter27_metrics.csv,315,4,metric; estimate; ci95_low; ci95_high; valid_draws
+scalers/sqsc_2022_fold0.json,3757,,
+scalers/sqsc_2022_fold1.json,3761,,
+scalers/sqsc_2022_fold2.json,3760,,
+scalers/sqsc_2022_fold3.json,3759,,
+scalers/sqsc_2022_fold4.json,3767,,
+scalers/sqsc_2023_fold0.json,3762,,
+scalers/sqsc_2023_fold1.json,3768,,
+scalers/sqsc_2023_fold2.json,3772,,
+scalers/sqsc_2023_fold3.json,3760,,
+scalers/sqsc_2023_fold4.json,3757,,
+scalers/sqsc_2024_fold0.json,3753,,
+scalers/sqsc_2024_fold1.json,3753,,
+scalers/sqsc_2024_fold2.json,3747,,
+scalers/sqsc_2024_fold3.json,3755,,
+scalers/sqsc_2024_fold4.json,3752,,
+scripts/check_weights.py,947,,
+scripts/reproduce_metrics.py,2262,,
+scripts/verify_package.py,507,,
+src/sqsc_model.py,1017,,
+src/wheat_yield/__init__.py,48,,
+src/wheat_yield/configuration.py,2338,,
+src/wheat_yield/data/calendar_context.py,1392,,
+src/wheat_yield/losses/__init__.py,48,,
+src/wheat_yield/losses/joint_area_yield.py,4734,,
+src/wheat_yield/models/__init__.py,48,,
+src/wheat_yield/models/adaptive_fusion.py,9516,,
+src/wheat_yield/models/calendar_area_yield_model.py,8652,,
+src/wheat_yield/models/calendar_baseline_models.py,3202,,
+src/wheat_yield/models/conditional_head.py,3938,,
+src/wheat_yield/models/embeddings.py,6309,,
+src/wheat_yield/models/informer.py,15483,,
+src/wheat_yield/models/shared_query.py,4232,,
+src/wheat_yield/models/spatial_gat.py,11914,,
+src/wheat_yield/models/static_encoder.py,1683,,
+src/wheat_yield/models/temporal_pooling.py,2133,,
+src/wheat_yield/models/wheat_yield_model.py,21627,,
+src/wheat_yield/models/yield_heads.py,3044,,
+src/wheat_yield/training/__init__.py,48,,
+src/wheat_yield/training/calendar_runtime.py,4560,,

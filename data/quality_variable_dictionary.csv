@@ -1,0 +1,25 @@
+顺序,字段,角色,单位或变换
+1,mod13_source_count,导出后可观察的质量、有效覆盖或源景数,源景数原值保留；模型端n/(n+1)
+2,mod13_all_zero_ambiguous_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+3,mod13_valid_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+4,mod13_qa_good_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+5,mod13_qa_flag_present_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+6,mod13_cloud_flag_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+7,mod13_cloud_flag_present_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+8,mod13_qa_rejected_zero_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+9,mcd15_source_count,导出后可观察的质量、有效覆盖或源景数,源景数原值保留；模型端n/(n+1)
+10,mcd15_raw_numeric_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+11,mcd15_valid_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+12,mcd15_qa_good_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+13,mcd15_qa_flag_present_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+14,mcd15_cloud_flag_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+15,mcd15_cloud_flag_present_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+16,mcd15_qa_rejected_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+17,mod11_source_count,导出后可观察的质量、有效覆盖或源景数,源景数原值保留；模型端n/(n+1)
+18,lst_day_raw_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+19,lst_day_valid_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+20,lst_day_qa_good_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+21,lst_night_raw_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+22,lst_night_valid_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+23,lst_night_qa_good_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit
+24,lst_qa_flag_present_fraction,导出后可观察的质量、有效覆盖或源景数,比例或质量指示，不是原始QA bit

@@ -1,0 +1,25 @@
+分组,组内顺序,字段,含义,单位,来源,处理口径
+RS9,1,ndvi_median,归一化植被指数,无量纲,MOD13Q1,原值×0.0001；像元时间中位数后空间汇总
+RS9,2,evi_median,增强植被指数,无量纲,MOD13Q1,原值×0.0001；像元时间中位数后空间汇总
+RS9,3,lai_mean,叶面积指数,m²/m²,MCD15A3H,原值×0.1；像元时间均值后空间汇总
+RS9,4,fpar_mean,光合有效辐射吸收比例,0—1,MCD15A3H,原值×0.01；像元时间均值后空间汇总
+RS9,5,lst_day_mean_c,白天地表温度,°C,MOD11A2,原值×0.02-273.15；时间均值后空间汇总
+RS9,6,lst_night_mean_c,夜间地表温度,°C,MOD11A2,原值×0.02-273.15；时间均值后空间汇总
+RS9,7,sr_b01_median,红光反射率,无量纲,MOD13Q1,sur_refl_b01×0.0001；时间中位数后空间汇总
+RS9,8,sr_b02_median,近红外反射率,无量纲,MOD13Q1,sur_refl_b02×0.0001；时间中位数后空间汇总
+RS9,9,sr_b03_median,蓝光反射率,无量纲,MOD13Q1,sur_refl_b03×0.0001；时间中位数后空间汇总
+MET7,1,tmean_c,窗口内日平均气温的均值,°C,ERA5-Land,K-273.15；对窗口内有效日值取均值
+MET7,2,tmax_c,窗口内日最高气温的均值,°C,ERA5-Land,不是窗口所有日值的最大值
+MET7,3,tmin_c,窗口内日最低气温的均值,°C,ERA5-Land,不是窗口所有日值的最小值
+MET7,4,precip_sum_mm,窗口累计降水,mm,ERA5-Land,m×1000；日累计量求和，缺日则窗口累计为缺失
+MET7,5,solar_sum_mj_m2,窗口累计向下短波辐射,MJ/m²,ERA5-Land,J/m²×10^-6；日累计量求和，缺日保留缺失
+MET7,6,actual_et_sum_mm,窗口累计实际蒸散,mm,ERA5-Land,按项目符号约定为-e×1000；不能改写成潜在蒸散
+MET7,7,soil_water_l1_mean,第一层土壤体积含水量均值,m³/m³,ERA5-Land,0—7 cm层；窗口内有效日值均值
+Static8,1,elevation_m,平均高程,m,Copernicus DEM,网格有效像元均值
+Static8,2,slope_deg,平均坡度,度,Copernicus DEM,基于高程梯度计算坡度后空间均值
+Static8,3,terrain_relief_m,地形起伏度,m,Copernicus DEM,网格内有效高程最大值减最小值
+Static8,4,soil_organic_carbon_g_kg,土壤有机碳,g/kg,SoilGrids 2.0,soc×0.1；0—30 cm厚度加权
+Static8,5,soil_ph,土壤pH（水）,pH,SoilGrids 2.0,phh2o×0.1；0—30 cm厚度加权
+Static8,6,clay_fraction,黏粒质量比例,0—1,SoilGrids 2.0,clay×0.001；0—30 cm厚度加权
+Static8,7,sand_fraction,砂粒质量比例,0—1,SoilGrids 2.0,sand×0.001；0—30 cm厚度加权
+Static8,8,bulk_density_kg_m3,土壤容重,kg/m³,SoilGrids 2.0,bdod×10；0—30 cm厚度加权

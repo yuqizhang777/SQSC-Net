@@ -1,0 +1,5 @@
+# Historical model code used PyTorch 2.8.0+cu128.
+# Local CPU checkpoint restoration was verified with 2.10.0+cu126.
+# Install the appropriate official PyTorch build for your hardware separately.
+torch>=2.8,<2.11
+PyYAML>=6,<7
