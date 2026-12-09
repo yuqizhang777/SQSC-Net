@@ -2,7 +2,9 @@
 
 Data and model artifacts accompanying **Grid-Based Yield Prediction for Wheat Using Multi-Source Data Fusion: A Novel Weakly Supervised Deep Learning Framework**.
 
-Authors: Yuqi Zhang, Yue Chen, and Yangjie Wang, Business School, Central South University.
+Authors: Yuqi Zhang, Yue Chen, Yangjie Wang, and Yunlong Mi, Business School, Central South University.
+
+Corresponding author: Yangjie Wang.
 
 ## Download and read the data
 

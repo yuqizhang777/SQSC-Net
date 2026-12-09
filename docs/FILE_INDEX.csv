@@ -50,7 +50,7 @@ docs/DATA.md,6246,,
 docs/MODEL.md,1602,,
 docs/RELEASE_STATUS.md,823,,
 docs/REUSE.md,802,,
-README.md,5500,,
+README.md,5551,,
 requirements-model.txt,226,,
 results/ablation_results.csv,2069,16,period; configuration; model_id; query_encoder; seasonal_gain; n; lead_days; seed; SSE; SST; r2; delta_r2
 results/leadtime_results.csv,795,12,period; lead_days; model; n; seed; r2; table4_r2
