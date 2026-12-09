@@ -4,5 +4,5 @@ torch==2.8.0
 numpy>=2.2,<2.5
 pandas>=2.2,<2.4
 pyarrow>=19,<23
-catboost==1.2.8
+catboost==1.2.10
 PyYAML>=6,<7

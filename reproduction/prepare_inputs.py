@@ -19,14 +19,17 @@ def prepare(asset_root, output, year, fold, stage, audit_only=False):
     if output.exists() and any(output.iterdir()):
         raise FileExistsError('Use an empty output directory; prior prepared inputs are immutable')
     output.mkdir(parents=True,exist_ok=True)
-    # One historical loader is released with the code rather than duplicated in
-    # the large data archive. Refuse to overwrite a non-identical copy.
+    # Small frozen support files are released with the code rather than
+    # duplicated in the large data archive. Reject non-identical existing files.
     import shutil
-    extra=REPO/'reproduction/archive/conditional_inputs.py'
-    target=Path(asset_root)/'root/wheat_conditional_head_gain_20261112_v1/code/inputs.py'
-    target.parent.mkdir(parents=True,exist_ok=True)
-    if target.exists() and sha(target)!=sha(extra):raise ValueError('Archived loader differs')
-    if not target.exists():shutil.copy2(extra,target)
+    additions={
+      'conditional_inputs.py':'root/wheat_conditional_head_gain_20261112_v1/code/inputs.py',
+      'final2024_freeze.json':'root/autodl-tmp/wheat_calendar_main12_20261023_v1/final_evaluation_v1/freeze.json'}
+    for name,relative in additions.items():
+        extra=REPO/'reproduction/archive'/name;target=Path(asset_root)/relative
+        target.parent.mkdir(parents=True,exist_ok=True)
+        if target.exists() and sha(target)!=sha(extra):raise ValueError('Archived support file differs: '+name)
+        if not target.exists():shutil.copy2(extra,target)
     activate(asset_root)
     import torch
     torch.set_num_threads(2)

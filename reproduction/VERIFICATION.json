@@ -53,6 +53,39 @@
     "first_batch_counties": 1,
     "first_update_loss": 0.6005631685256958
   },
+  "isolated_asset_checks": {
+    "passed": true,
+    "uses_independently_extracted_archive": true,
+    "original_data_root_symlink": false,
+    "archive_files": 2896,
+    "checks": [
+      {
+        "year": 2024,
+        "fold": 0,
+        "stage": "outer",
+        "contexts": 1,
+        "audit_only": true,
+        "seconds": 110.92170929908752
+      },
+      {
+        "year": 2022,
+        "fold": 0,
+        "stage": "inner",
+        "contexts": 2,
+        "audit_only": true,
+        "seconds": 124.21949619054794
+      }
+    ]
+  },
+  "tested_environment": {
+    "platform": "Linux",
+    "python": "3.13.9",
+    "torch": "2.8.0+cu128",
+    "catboost": "1.2.10",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "pyarrow": "21.0.0"
+  },
   "frozen_metric_recomputation": {
     "county_years": 1247,
     "prediction_rows": 7482,

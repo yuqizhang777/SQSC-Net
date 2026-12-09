@@ -251,8 +251,8 @@
   },
   {
     "file": "docs/FILE_INDEX.csv",
-    "bytes": 7910,
-    "sha256": "85f9c79c9f5a2c83a07cbfe3a5e7e24a4705c8c4e6b21085d71c4e5bdfc97c82"
+    "bytes": 7961,
+    "sha256": "0bf60d32877157dab8b40c66ba3df99098b850cd298b05c844aeb92780770925"
   },
   {
     "file": "docs/MODEL.md",
@@ -261,8 +261,8 @@
   },
   {
     "file": "docs/RELEASE_STATUS.md",
-    "bytes": 1340,
-    "sha256": "bf2dfeb886e95e08059f7598fe80b27d7b31511b050fd4db7df0415949450e2f"
+    "bytes": 1719,
+    "sha256": "62a16a52c688cc018e852d9d66a838b74ab56d257d3c51d32ccedf0155fd3e47"
   },
   {
     "file": "docs/REUSE.md",
@@ -271,18 +271,23 @@
   },
   {
     "file": "docs/TRAINING.md",
-    "bytes": 6255,
-    "sha256": "011198894b4bc5687ef4d8649c184bac2fa9b9b944e66c49acab9ea8a4b5350c"
+    "bytes": 6534,
+    "sha256": "c4bbe2a7bb52273892e59c563960c364d5b922e8720ddc5fe0b292f44a1314ca"
   },
   {
     "file": "reproduction/VERIFICATION.json",
-    "bytes": 1777,
-    "sha256": "41c8296bd9a0e9a681b50afb776e04e6e5035368a3ba1288844b207a9f4569bb"
+    "bytes": 2519,
+    "sha256": "8cacf722fc4f35b852818a81dd84ddab32ad5f7259eecc3c53543dbb35919e8b"
   },
   {
     "file": "reproduction/archive/conditional_inputs.py",
     "bytes": 7374,
     "sha256": "58d782fa6a6196abdbfa33d9077e4b32ae946b476d6f4aaec543bb7ab2c2a53d"
+  },
+  {
+    "file": "reproduction/archive/final2024_freeze.json",
+    "bytes": 27759,
+    "sha256": "54c33c790227d46a645882a7cc82d52c2d766f124aa1e72109633b2c746c6459"
   },
   {
     "file": "reproduction/check_resume.py",
@@ -296,13 +301,13 @@
   },
   {
     "file": "reproduction/legacy_inputs.py",
-    "bytes": 9380,
-    "sha256": "f471d9889f2099257e985e3a41db38e30320648f2a4bde87f1e8cfd07a66d896"
+    "bytes": 9894,
+    "sha256": "ca158693648e316caca9d7bd89bda0516742b3dc9d217fdbc432ca16e573ac43"
   },
   {
     "file": "reproduction/prepare_inputs.py",
-    "bytes": 4378,
-    "sha256": "eccbcf42a17c4802dd9bc1653a205c61e03b7d808e8251ab8e14948c8fb9e7e0"
+    "bytes": 4602,
+    "sha256": "5ab9b138d144463b773f850e1a7d617f29fd16579f59880f2474790ed4bfeb2f"
   },
   {
     "file": "reproduction/replay_checkpoint.py",
@@ -311,8 +316,8 @@
   },
   {
     "file": "reproduction/train.py",
-    "bytes": 13645,
-    "sha256": "3c1de68e84286f9b36e17f499c4cd83b0bc7e2066b0990de3c1cab68e5fad7b4"
+    "bytes": 14034,
+    "sha256": "a83c4db34433a96fa1cd9d459078bac05c2d10643bc5f52820966f28ba8e8795"
   },
   {
     "file": "requirements-model.txt",
@@ -321,8 +326,8 @@
   },
   {
     "file": "requirements-training.txt",
-    "bytes": 245,
-    "sha256": "4f02071b75d103a79303a5a9cb3e36f2d9d6665658ff675d1f63334a4257942c"
+    "bytes": 246,
+    "sha256": "2214fa2494d2edfffe57527dc35c4ad599975c0fe217cbfd6c4b1a702cd94464"
   },
   {
     "file": "results/ablation_results.csv",

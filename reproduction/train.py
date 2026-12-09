@@ -130,7 +130,11 @@ def main():
     a.output.mkdir(parents=True,exist_ok=True)
     index=json.loads((a.prepared/'prepared.json').read_text());year,fold=index['year'],index['fold']
     if index.get('audit_only'):raise ValueError('Audit-only input records cannot be used for training')
-    cfg=json.loads((REPO/f'configs/sqsc_{year}_fold{fold}.json').read_text())
+    config_file=REPO/f'configs/sqsc_{year}_fold{fold}.json'
+    file_manifest=json.loads((REPO/'manifest.json').read_text())
+    expected=next(x['sha256']for x in file_manifest if x['file']==config_file.relative_to(REPO).as_posix())
+    if sha(config_file)!=expected:raise ValueError('Released model configuration changed')
+    cfg=json.loads(config_file.read_text())
     native,paired,balance=sampler_modules(a.assets)
     states={}
     for name,record in index['contexts'].items():
@@ -156,6 +160,7 @@ def main():
         if (choice['year'],choice['fold'])!=(year,fold):raise ValueError('Selection case differs')
         if not outer:raise ValueError('Selection input is only for outer refit')
         epochs=int(choice['selected_epoch'])
+    if not 1<=epochs<=200:raise ValueError('Selected refit length is outside the declared budget')
     identity={'prepared_sha256':sha(a.prepared/'prepared.json'),'code_sha256':sha(Path(__file__)),
               'year':year,'fold':fold,'stage':index['stage'],'epoch_budget':epochs,'device_type':device.type}
     history=[];best=float('inf');best_epoch=0

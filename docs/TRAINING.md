@@ -6,7 +6,9 @@ The 30- and 90-day results and the comparison/ablation results remain in the rel
 
 ## Environment and download
 
-Use a separate Python environment. The original environment used Python 3.13 and PyTorch 2.8.0+cu128. Install the official PyTorch build suitable for your CUDA driver, then install the remaining dependencies in `requirements-training.txt`. CUDA is recommended for full training. CPU checks do not require a cloud account. Allow at least 8 GB of host memory for training multiple internal-validation contexts; input preparation streams contexts and keeps only one raw year in its cache.
+Use the current repository or the `training-60d-v1.1` source release with the unchanged `training-60d-v1` data archive. Version 1.1 includes the frozen 2024 support metadata and portable path resolution; the initial v1 source archive is superseded.
+
+Use a separate Python environment. This workflow was checked on Linux with Python 3.13.9, PyTorch 2.8.0+cu128 and CatBoost 1.2.10. Install the official PyTorch build suitable for your CUDA driver, then install the remaining dependencies in `requirements-training.txt`. CUDA is recommended for full training. CPU checks do not require a cloud account. Allow at least 8 GB of host memory for training multiple internal-validation contexts; input preparation streams contexts and keeps only one raw year in its cache.
 
 Run from the repository root:
 

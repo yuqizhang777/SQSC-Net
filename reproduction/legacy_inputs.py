@@ -83,6 +83,14 @@ def activate(asset_root):
                 args = (str(_ROOT) + p, *args[1:])
         init(self, *args)
     Path.__init__ = mapped
+    original_spec=importlib.util.spec_from_file_location
+    def mapped_spec(name, location=None, *args, **kwargs):
+        if isinstance(location,(str,os.PathLike)):
+            value=str(location).replace('\\','/')
+            if value.startswith('/root/wheat_') or value.startswith('/root/autodl-tmp/wheat_calendar_main12_') or any(value.startswith(a+'/') for a in _ALIASES):
+                location=str(Path(value))
+        return original_spec(name,location,*args,**kwargs)
+    importlib.util.spec_from_file_location=mapped_spec
     def bound_loads(*args, **kwargs):
         if 'object_hook' not in kwargs and 'object_pairs_hook' not in kwargs:
             kwargs['object_hook'] = BoundDictionary
@@ -91,7 +99,6 @@ def activate(asset_root):
     runtime = Path('/root/wheat_validation_redesign_20261025_v2/runtime')
     sys.path.insert(0, str(runtime))
     sys.path.insert(0, str(REPO / 'src'))
-    import importlib
     for name in ['wheat_yield', 'wheat_yield.data', 'wheat_yield.models', 'wheat_yield.training', 'wheat_yield.losses']:
         package = importlib.import_module(name)
         extra = str(runtime.joinpath(*name.split('.')))
