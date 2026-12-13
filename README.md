@@ -1,6 +1,8 @@
 # SQSC-Net: Gridded Wheat Yield Prediction
 
-Data and model artifacts accompanying **Grid-Based Yield Prediction for Wheat Using Multi-Source Data Fusion: A Novel Weakly Supervised Deep Learning Framework**.
+This repository contains the data and model files for **Weakly Supervised Gridded Yield Prediction for Winter and Spring Wheat Using Multi-Source Data Fusion**.
+
+The Shared-Query and Static-Conditioned Network (SQSC-Net) estimates winter and spring wheat yields separately on a 10-km grid. County-level wheat statistics provide supervision during training.
 
 Authors: Yuqi Zhang, Yue Chen, Yangjie Wang, and Yunlong Mi, Business School, Central South University.
 
@@ -45,7 +47,7 @@ The script checks duplicate records, consistent evaluation samples across models
 | 2022–2023 pooled | 855 | 0.6903 | 896.84 |
 | 2024 | 392 | 0.7301 | 876.65 |
 
-The pooled result is computed from all 855 records, rather than by averaging annual R². The historical identifier `soil_head_gain` denotes the complete SQSC-Net. The paper's main evaluation years are 2022 and 2023; 2024 is evaluated separately. The grid predictions use a 60-day lead time. Supplementary result tables in `results/` include ablations and other lead times.
+The pooled result is computed from all 855 records, rather than by averaging annual R². The historical identifier `soil_head_gain` denotes the complete SQSC-Net. The paper's main evaluation years are 2022 and 2023; 2024 is evaluated separately. For the grid predictions, the forecast cutoff falls 60 days before the start of the earliest wheat harvest period in each county’s crop calendar. Winter and spring wheat share that cutoff. Supplementary result tables in `results/` include ablations and other lead times.
 
 ## Model artifacts
 
