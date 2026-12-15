@@ -4,9 +4,15 @@ This repository contains the data and model files for **Weakly Supervised Gridde
 
 The Shared-Query and Static-Conditioned Network (SQSC-Net) estimates winter and spring wheat yields separately on a 10-km grid. County-level wheat statistics provide supervision during training.
 
-Authors: Yuqi Zhang, Yue Chen, Yangjie Wang, and Yunlong Mi, Business School, Central South University.
+## Authors and affiliations
 
-Corresponding author: Yangjie Wang.
+Yuqi Zhang<sup>1</sup>, Yue Chen<sup>1</sup>, Jiayu Sun<sup>2</sup>, Nan Zhang<sup>3</sup>, and Haozun Sun<sup>3</sup>
+
+1. Business School, Central South University, Changsha 410083, China
+2. College of Landscape Architecture and Architecture, Central South University of Forestry and Technology, Changsha 410004, China
+3. School of Architecture and Art, Central South University, Changsha 410083, China
+
+Haozun Sun is the corresponding author.
 
 ## Download and read the data
 

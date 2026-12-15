@@ -6,8 +6,8 @@
   },
   {
     "file": "README.md",
-    "bytes": 7087,
-    "sha256": "82de872dfd2481bc2b83f1c33d2290dd320214d02b08bdd960591a1c95f3c90c"
+    "bytes": 7420,
+    "sha256": "f420c3048b68a6de3f28b0dee3874659cba073c390f37fa12669b065271bd499"
   },
   {
     "file": "checkpoints/manifest.json",
@@ -252,7 +252,7 @@
   {
     "file": "docs/FILE_INDEX.csv",
     "bytes": 7961,
-    "sha256": "4f77354433df220053ee10cd77c53b1d55b375e5e5e03ba3873bdebff287d101"
+    "sha256": "84a771432c09585eac9c29a027cddcd6bcf55e4f8642ef0171385f0c2d3b9da5"
   },
   {
     "file": "docs/MODEL.md",
